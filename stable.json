@@ -1,23 +1,23 @@
 {
   "channel": "stable",
-  "releaseNumber": 46,
-  "version": "2026-12-03.46-market-price-normalization",
+  "releaseNumber": 47,
+  "version": "2026-12-03.47-adaptive-rate-filter",
   "files": [
     {
       "name": "server.mjs",
-      "sha256": "9b36114ee1dcd01cbdbc45a11fe6aa54819b7dc6061e61c001afe76c50dc25a2",
-      "url": "https://raw.githubusercontent.com/AkiyamaKira2003/Kira-Rate-Agent-Updates/main/v46/server.mjs"
+      "sha256": "f7caf65874ef3834802f3604e01e1592ba6302d1e6fce00bff6fa2d43b5126cb",
+      "url": "https://raw.githubusercontent.com/AkiyamaKira2003/Kira-Rate-Agent-Updates/main/v47/server.mjs"
     },
     {
       "name": "market-pulse.mjs",
-      "sha256": "e4a4ca9ba5c8b4e15f432732fcd3470ff55bbffaf3f5e5d57443baaf03d70fef",
-      "url": "https://raw.githubusercontent.com/AkiyamaKira2003/Kira-Rate-Agent-Updates/main/v46/market-pulse.mjs"
+      "sha256": "db7bb589215e9ecc9aa84e6fabc98934977b1e85f5e8e204ee0b1487519950a4",
+      "url": "https://raw.githubusercontent.com/AkiyamaKira2003/Kira-Rate-Agent-Updates/main/v47/market-pulse.mjs"
     },
     {
       "name": "agent-updater.mjs",
       "sha256": "6f73e217a89a3b7cdd964f716156f30300cb5eb965ab9ee073cbdcdc7772d57f",
-      "url": "https://raw.githubusercontent.com/AkiyamaKira2003/Kira-Rate-Agent-Updates/main/v46/agent-updater.mjs"
+      "url": "https://raw.githubusercontent.com/AkiyamaKira2003/Kira-Rate-Agent-Updates/main/v47/agent-updater.mjs"
     }
   ],
-  "signature": "5tejS2BwoDOV7CVntSn61bxIy+UC22VhTux3T/ZmKso3Tga9vset7e8o5iDXzCJWFfVBWmqzJWHe8XmQk/PFBQ=="
+  "signature": "JziPef9nol16P00Z2SzOLSyO6e0I0o6a/oWAsS2iDFLU/Aom9Y8mOWo+KYL8d/zQfivfe81E7SllGMliQGWsDg=="
 }
