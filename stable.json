@@ -1,23 +1,23 @@
 {
   "channel": "stable",
-  "releaseNumber": 48,
-  "version": "2026-12-07.48-wowforever-gold100",
+  "releaseNumber": 49,
+  "version": "2026-12-23.49-barotem-response-diagnostics",
   "files": [
     {
       "name": "server.mjs",
-      "sha256": "17a35af77f931cf2d874243bac14411bedab82546c2722eb8cb408615405ef59",
-      "url": "https://raw.githubusercontent.com/AkiyamaKira2003/Kira-Rate-Agent-Updates/main/v48/server.mjs"
+      "sha256": "256b53f551be89401088d71acde4a0629fa2e03671cb9d4b5fa718f397762fb4",
+      "url": "https://raw.githubusercontent.com/AkiyamaKira2003/Kira-Rate-Agent-Updates/main/v49/server.mjs"
     },
     {
       "name": "market-pulse.mjs",
       "sha256": "db7bb589215e9ecc9aa84e6fabc98934977b1e85f5e8e204ee0b1487519950a4",
-      "url": "https://raw.githubusercontent.com/AkiyamaKira2003/Kira-Rate-Agent-Updates/main/v48/market-pulse.mjs"
+      "url": "https://raw.githubusercontent.com/AkiyamaKira2003/Kira-Rate-Agent-Updates/main/v49/market-pulse.mjs"
     },
     {
       "name": "agent-updater.mjs",
       "sha256": "6f73e217a89a3b7cdd964f716156f30300cb5eb965ab9ee073cbdcdc7772d57f",
-      "url": "https://raw.githubusercontent.com/AkiyamaKira2003/Kira-Rate-Agent-Updates/main/v48/agent-updater.mjs"
+      "url": "https://raw.githubusercontent.com/AkiyamaKira2003/Kira-Rate-Agent-Updates/main/v49/agent-updater.mjs"
     }
   ],
-  "signature": "HxWjNYHLaG3ZsElq7CPu8nG+pJNTvd/A2ORPHaoyps2+ySpH7cbK8jueUBMnmGscSMNkp+cWSP4/+kZvH8LnAA=="
+  "signature": "Beg2IsQfmRCQ3/lIAGyBSFRy0usdYmNy9tYRkxTy50BlOzREvolfd68PazFLH6mePL7QRDDQPlKXWRUv/QGJDg=="
 }
