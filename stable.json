@@ -1,23 +1,23 @@
 {
   "channel": "stable",
-  "releaseNumber": 51,
-  "version": "2026-12-23.51-barotem-rate-limit-guard",
+  "releaseNumber": 52,
+  "version": "2026-12-23.52-explicit-barotem-429-guard",
   "files": [
     {
       "name": "server.mjs",
-      "sha256": "61f4d3a867a92a811c9677dd7ccec10d1725c7d7f98051158845278a0a349cab",
-      "url": "https://raw.githubusercontent.com/AkiyamaKira2003/Kira-Rate-Agent-Updates/main/v51/server.mjs"
+      "sha256": "691f835ba0f75a94756ede0f2d87e2a00ce3ace6b89259f4f3263de156e72cfe",
+      "url": "https://raw.githubusercontent.com/AkiyamaKira2003/Kira-Rate-Agent-Updates/main/v52/server.mjs"
     },
     {
       "name": "market-pulse.mjs",
       "sha256": "db7bb589215e9ecc9aa84e6fabc98934977b1e85f5e8e204ee0b1487519950a4",
-      "url": "https://raw.githubusercontent.com/AkiyamaKira2003/Kira-Rate-Agent-Updates/main/v51/market-pulse.mjs"
+      "url": "https://raw.githubusercontent.com/AkiyamaKira2003/Kira-Rate-Agent-Updates/main/v52/market-pulse.mjs"
     },
     {
       "name": "agent-updater.mjs",
       "sha256": "6f73e217a89a3b7cdd964f716156f30300cb5eb965ab9ee073cbdcdc7772d57f",
-      "url": "https://raw.githubusercontent.com/AkiyamaKira2003/Kira-Rate-Agent-Updates/main/v51/agent-updater.mjs"
+      "url": "https://raw.githubusercontent.com/AkiyamaKira2003/Kira-Rate-Agent-Updates/main/v52/agent-updater.mjs"
     }
   ],
-  "signature": "h2UBgmzgktd/KSgwwb4mycap2rJ3P1wX/BPbowD8G4gUqinWHEcdjASA0M9dnjB3jKJ0isgc7S3F8IuzhtBjDg=="
+  "signature": "rMcOCvp91si8JvnM7avS5hvgrOj8qDPzAIT6eCDRAmn/uKzKrkH1c9TnIJqEhFafJBkY3P3GyuQt4UxkbFLVBw=="
 }
